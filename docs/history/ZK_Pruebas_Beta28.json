@@ -1,0 +1,19 @@
+{
+  "version": "0.28.0",
+  "tests_passed": 81,
+  "unit_tests_by_module": {
+    "fit": 18,
+    "skinning": 22,
+    "caging": 20,
+    "preparation": 21
+  },
+  "models_sha256_identical": 32,
+  "python_modules_syntax_checked": 48,
+  "native_blender_executed": false,
+  "native_roblox_executed": false,
+  "native_smoke_prepared": true,
+  "official_validation": false,
+  "rollback_test_scope": "simulated callbacks, not native objects",
+  "roblox_plugin_version": "0.2",
+  "export_automated": false
+}

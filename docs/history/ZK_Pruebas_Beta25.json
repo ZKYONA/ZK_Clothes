@@ -1,0 +1,15 @@
+{
+  "version": "0.25",
+  "models_preserved": 32,
+  "python_modules_parsed": 42,
+  "zip_integrity": true,
+  "test_log": "test_anisotropic (__main__.FitTests.test_anisotropic) ... ok\ntest_clearance_fixed (__main__.FitTests.test_clearance_fixed) ... ok\ntest_clearance_scaled (__main__.FitTests.test_clearance_scaled) ... ok\ntest_degenerate (__main__.FitTests.test_degenerate) ... ok\ntest_guard_collapse (__main__.FitTests.test_guard_collapse) ... ok\ntest_guard_identity (__main__.FitTests.test_guard_identity) ... ok\ntest_guard_shrink (__main__.FitTests.test_guard_shrink) ... ok\ntest_guard_stretch (__main__.FitTests.test_guard_stretch) ... ok\ntest_guard_translation (__main__.FitTests.test_guard_translation) ... ok\ntest_guard_zero_opened (__main__.FitTests.test_guard_zero_opened) ... ok\ntest_identity (__main__.FitTests.test_identity) ... ok\ntest_invalid_indices (__main__.FitTests.test_invalid_indices) ... ok\ntest_mismatched (__main__.FitTests.test_mismatched) ... ok\ntest_multitriangle (__main__.FitTests.test_multitriangle) ... ok\ntest_negative_offset (__main__.FitTests.test_negative_offset) ... ok\ntest_nonfinite (__main__.FitTests.test_nonfinite) ... ok\ntest_rotation (__main__.FitTests.test_rotation) ... ok\ntest_translation (__main__.FitTests.test_translation) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 0.011s\n\nOK\n",
+  "native_blender_test": "not run",
+  "native_roblox_test": "not run",
+  "fit_limitations": [
+    "Requires matching reference topology and index correspondence",
+    "No body collision or UGC validation",
+    "No rigging or cage generation",
+    "Only static garments"
+  ]
+}

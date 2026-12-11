@@ -1,0 +1,22 @@
+{
+  "version": "0.26",
+  "skinning_tests": {
+    "passed": 22,
+    "total": 22
+  },
+  "fit_regression_tests": {
+    "passed": 18,
+    "total": 18
+  },
+  "python_modules_syntax_checked": 44,
+  "original_glb_sha256_equal": 32,
+  "native_blender_test": "not run",
+  "native_roblox_test": "not run",
+  "roblox_plugin_version": "0.2 unchanged",
+  "limitations": [
+    "No new skeleton generated",
+    "Reference body must already be skinned",
+    "Nearest triangle may assign wrong limb weights",
+    "R15 hierarchy, cages and pose collisions not validated"
+  ]
+}

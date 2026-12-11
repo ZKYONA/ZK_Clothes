@@ -1,0 +1,18 @@
+{
+  "version": "0.27.0",
+  "tests": {
+    "caging": 20,
+    "skinning_regression": 22,
+    "fit_regression": 18,
+    "total_passed": 60
+  },
+  "preserved_glb_sha256": 32,
+  "python_modules_parsed": 46,
+  "addon_zip_integrity": true,
+  "native_blender_tested": false,
+  "native_roblox_tested": false,
+  "official_template_tested": false,
+  "cage_coverage_certified": false,
+  "roblox_plugin_version": "0.2",
+  "scope": "Synthetic algorithm tests; no real avatar or marketplace certification."
+}

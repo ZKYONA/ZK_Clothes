@@ -1,0 +1,21 @@
+{
+  "version": "0.33",
+  "new_tests": 20,
+  "python_tests": {
+    "test_caging": 20,
+    "test_skinning": 22,
+    "test_pattern_quality": 24,
+    "test_fbx_package": 15,
+    "test_preparation": 21,
+    "test_landmark_fit": 20,
+    "test_photo_adaptive": 20,
+    "test_fit": 18
+  },
+  "python_passed_current_run": 160,
+  "lua_historical_passed": 38,
+  "lua_rerun": false,
+  "glb_preserved_sha256": 32,
+  "native_blender_tested": false,
+  "native_roblox_tested": false,
+  "scope": "manual corresponding 3D landmarks; topology independent; not collision validated; integrated preparation unchanged"
+}

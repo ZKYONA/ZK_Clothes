@@ -1,0 +1,13 @@
+{
+  "version": "0.29",
+  "new_tests": 15,
+  "regression_tests": 81,
+  "total_passed": 96,
+  "test_scope": "Python unit tests; FBX writer simulated; no native Blender/Roblox execution",
+  "python_modules_syntax_checked": 50,
+  "glb_assets_sha256_identical": 32,
+  "native_fbx_smoke_executed": false,
+  "native_roundtrip_verified": false,
+  "roblox_studio_verified": false,
+  "roblox_plugin_version": "0.2"
+}

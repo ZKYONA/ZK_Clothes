@@ -1,0 +1,291 @@
+{
+  "version": "0.24",
+  "assertion_groups_passed": 25,
+  "assets_tested": 8,
+  "accepted_candidates": 2,
+  "models_unchanged": 32,
+  "blender_native": false,
+  "roblox_native": false,
+  "results": [
+    {
+      "accepted": false,
+      "attempts": [],
+      "max_displacement_fraction": 0.0,
+      "reason": "no_same_shell_transverse",
+      "asset": "Skirt",
+      "before": {
+        "same_shell_transverse": 0,
+        "between_shells_transverse": 0,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      },
+      "after": {
+        "same_shell_transverse": 0,
+        "between_shells_transverse": 0,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      }
+    },
+    {
+      "accepted": false,
+      "attempts": [],
+      "max_displacement_fraction": 0.0,
+      "reason": "no_same_shell_transverse",
+      "asset": "Pleated_ACADEMY",
+      "before": {
+        "same_shell_transverse": 0,
+        "between_shells_transverse": 0,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      },
+      "after": {
+        "same_shell_transverse": 0,
+        "between_shells_transverse": 0,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      }
+    },
+    {
+      "accepted": false,
+      "attempts": [],
+      "max_displacement_fraction": 0.0,
+      "reason": "no_same_shell_transverse",
+      "asset": "Chain",
+      "before": {
+        "same_shell_transverse": 0,
+        "between_shells_transverse": 324,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      },
+      "after": {
+        "same_shell_transverse": 0,
+        "between_shells_transverse": 324,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      }
+    },
+    {
+      "accepted": false,
+      "attempts": [
+        {
+          "factor": 0.25,
+          "displacement_fraction": 0.0037500146698297328,
+          "accepted": false,
+          "counts": {
+            "same_shell_transverse": 0,
+            "between_shells_transverse": 644,
+            "same_shell_other": 0,
+            "between_shells_other": 8
+          },
+          "reason": "no_verified_improvement"
+        },
+        {
+          "factor": 0.5,
+          "displacement_fraction": 0.0075000131465469055,
+          "accepted": false,
+          "counts": {
+            "same_shell_transverse": 0,
+            "between_shells_transverse": 646,
+            "same_shell_other": 0,
+            "between_shells_other": 8
+          },
+          "reason": "no_verified_improvement"
+        },
+        {
+          "factor": 1.0,
+          "displacement_fraction": 0.015000014722017188,
+          "accepted": false,
+          "counts": {
+            "same_shell_transverse": 0,
+            "between_shells_transverse": 646,
+            "same_shell_other": 0,
+            "between_shells_other": 8
+          },
+          "reason": "no_verified_improvement"
+        }
+      ],
+      "max_displacement_fraction": 0.0,
+      "reason": "no_verified_improvement",
+      "asset": "ShoeL",
+      "before": {
+        "same_shell_transverse": 67,
+        "between_shells_transverse": 643,
+        "same_shell_other": 0,
+        "between_shells_other": 17
+      },
+      "after": {
+        "same_shell_transverse": 67,
+        "between_shells_transverse": 643,
+        "same_shell_other": 0,
+        "between_shells_other": 17
+      }
+    },
+    {
+      "accepted": false,
+      "attempts": [
+        {
+          "factor": 0.25,
+          "displacement_fraction": 0.0037500463035969,
+          "accepted": false,
+          "reason": "distortion_guard"
+        },
+        {
+          "factor": 0.5,
+          "displacement_fraction": 0.007500040873464746,
+          "accepted": false,
+          "reason": "distortion_guard"
+        },
+        {
+          "factor": 1.0,
+          "displacement_fraction": 0.015000042861051182,
+          "accepted": false,
+          "reason": "distortion_guard"
+        }
+      ],
+      "max_displacement_fraction": 0.0,
+      "reason": "no_verified_improvement",
+      "asset": "Tee",
+      "before": {
+        "same_shell_transverse": 732,
+        "between_shells_transverse": 0,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      },
+      "after": {
+        "same_shell_transverse": 732,
+        "between_shells_transverse": 0,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      }
+    },
+    {
+      "accepted": true,
+      "attempts": [
+        {
+          "factor": 0.25,
+          "displacement_fraction": 0.003750011320088017,
+          "accepted": true,
+          "counts": {
+            "same_shell_transverse": 460,
+            "between_shells_transverse": 106,
+            "same_shell_other": 0,
+            "between_shells_other": 0
+          }
+        },
+        {
+          "factor": 0.5,
+          "displacement_fraction": 0.00750001878622225,
+          "accepted": true,
+          "counts": {
+            "same_shell_transverse": 276,
+            "between_shells_transverse": 106,
+            "same_shell_other": 0,
+            "between_shells_other": 0
+          }
+        },
+        {
+          "factor": 1.0,
+          "displacement_fraction": 0.015000016884788487,
+          "accepted": false,
+          "reason": "distortion_guard"
+        }
+      ],
+      "max_displacement_fraction": 0.00750001878622225,
+      "reason": "reduced_detected_crossings",
+      "asset": "Cargo",
+      "before": {
+        "same_shell_transverse": 693,
+        "between_shells_transverse": 106,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      },
+      "after": {
+        "same_shell_transverse": 276,
+        "between_shells_transverse": 106,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      }
+    },
+    {
+      "accepted": true,
+      "attempts": [
+        {
+          "factor": 0.25,
+          "displacement_fraction": 0.003750018513580831,
+          "accepted": true,
+          "counts": {
+            "same_shell_transverse": 251,
+            "between_shells_transverse": 56,
+            "same_shell_other": 0,
+            "between_shells_other": 0
+          }
+        },
+        {
+          "factor": 0.5,
+          "displacement_fraction": 0.007500021995177654,
+          "accepted": false,
+          "reason": "distortion_guard"
+        },
+        {
+          "factor": 1.0,
+          "displacement_fraction": 0.015000022222844413,
+          "accepted": false,
+          "reason": "distortion_guard"
+        }
+      ],
+      "max_displacement_fraction": 0.003750018513580831,
+      "reason": "reduced_detected_crossings",
+      "asset": "Varsity",
+      "before": {
+        "same_shell_transverse": 464,
+        "between_shells_transverse": 56,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      },
+      "after": {
+        "same_shell_transverse": 251,
+        "between_shells_transverse": 56,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      }
+    },
+    {
+      "accepted": false,
+      "attempts": [
+        {
+          "factor": 0.25,
+          "displacement_fraction": 0.003750032399171014,
+          "accepted": false,
+          "reason": "distortion_guard"
+        },
+        {
+          "factor": 0.5,
+          "displacement_fraction": 0.007500032651354564,
+          "accepted": false,
+          "reason": "distortion_guard"
+        },
+        {
+          "factor": 1.0,
+          "displacement_fraction": 0.015000030626578207,
+          "accepted": false,
+          "reason": "distortion_guard"
+        }
+      ],
+      "max_displacement_fraction": 0.0,
+      "reason": "no_verified_improvement",
+      "asset": "Signature",
+      "before": {
+        "same_shell_transverse": 635,
+        "between_shells_transverse": 162,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      },
+      "after": {
+        "same_shell_transverse": 635,
+        "between_shells_transverse": 162,
+        "same_shell_other": 0,
+        "between_shells_other": 0
+      }
+    }
+  ]
+}
