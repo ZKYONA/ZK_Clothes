@@ -1,0 +1,1264 @@
+[
+  {
+    "key": "Signature",
+    "label": "Sudadera Signature",
+    "category": "Urbano",
+    "file": "Signature.glb",
+    "source": "Signature_Cerrada.glb",
+    "audit": {
+      "archivo": "Signature.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 3338,
+      "vertices_unidos_aprox": 2000,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": false,
+      "pesos_invalidos_float": null,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Bomber",
+    "label": "Bomber · PBR",
+    "category": "Urbano",
+    "file": "Bomber.glb",
+    "source": "Cerrado_bomber_V52_sin_texturas.glb + PBR original ZK_bomber_V42.glb",
+    "audit": {
+      "archivo": "Bomber.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 3104,
+      "vertices_unidos_aprox": 2002,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_bomber_V42.glb"
+  },
+  {
+    "key": "Varsity",
+    "label": "Varsity · PBR",
+    "category": "Urbano",
+    "file": "Varsity.glb",
+    "source": "Cerrado_varsity_V52_sin_texturas.glb + PBR original ZK_varsity_V42.glb",
+    "audit": {
+      "archivo": "Varsity.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 3428,
+      "vertices_unidos_aprox": 2014,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_varsity_V42.glb"
+  },
+  {
+    "key": "Jersey",
+    "label": "Camiseta fútbol · PBR",
+    "category": "Deporte",
+    "file": "Jersey.glb",
+    "source": "Cerrado_jersey_V52_sin_texturas.glb + PBR original ZK_jersey_V42.glb",
+    "audit": {
+      "archivo": "Jersey.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 2890,
+      "vertices_unidos_aprox": 1996,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_jersey_V42.glb"
+  },
+  {
+    "key": "Tee",
+    "label": "Oversize · PBR",
+    "category": "Urbano",
+    "file": "Tee.glb",
+    "source": "Cerrado_tee_V52_sin_texturas.glb + PBR original ZK_tee_V42.glb",
+    "audit": {
+      "archivo": "Tee.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 2890,
+      "vertices_unidos_aprox": 1996,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_tee_V42.glb"
+  },
+  {
+    "key": "Cargo",
+    "label": "Cargo baggy · PBR",
+    "category": "Urbano",
+    "file": "Cargo.glb",
+    "source": "Cerrado_cargo_V52_sin_texturas.glb + PBR original ZK_cargo_V43.glb",
+    "audit": {
+      "archivo": "Cargo.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_cargo_V43.glb"
+  },
+  {
+    "key": "Jogger",
+    "label": "Jogger · PBR",
+    "category": "Deporte",
+    "file": "Jogger.glb",
+    "source": "Cerrado_jogger_V52_sin_texturas.glb + PBR original ZK_jogger_V43.glb",
+    "audit": {
+      "archivo": "Jogger.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_jogger_V43.glb"
+  },
+  {
+    "key": "Shorts",
+    "label": "Shorts · PBR",
+    "category": "Deporte",
+    "file": "Shorts.glb",
+    "source": "Cerrado_shorts_V52_sin_texturas.glb + PBR original ZK_shorts_V43.glb",
+    "audit": {
+      "archivo": "Shorts.glb",
+      "triangulos": 3488,
+      "limite_4000": true,
+      "vertices_exportados": 2380,
+      "vertices_unidos_aprox": 1742,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_shorts_V43.glb"
+  },
+  {
+    "key": "Skirt",
+    "label": "Falda simulada",
+    "category": "Elegante",
+    "file": "Skirt.glb",
+    "source": "Falda_V53.glb",
+    "audit": {
+      "archivo": "Skirt.glb",
+      "triangulos": 3040,
+      "limite_4000": true,
+      "vertices_exportados": 1916,
+      "vertices_unidos_aprox": 1520,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": false,
+      "pesos_invalidos_float": null,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Chain",
+    "label": "Cadena",
+    "category": "Joyería",
+    "file": "Chain.glb",
+    "source": "V47_jewel_chain.glb",
+    "audit": {
+      "archivo": "Chain.glb",
+      "triangulos": 2624,
+      "limite_4000": true,
+      "vertices_exportados": 1645,
+      "vertices_unidos_aprox": 1312,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": false,
+      "pesos_invalidos_float": null,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "ShoeL",
+    "label": "Zapatilla izquierda",
+    "category": "Calzado",
+    "file": "ShoeL.glb",
+    "source": "V47_shoe_L_shoe_L.glb",
+    "audit": {
+      "archivo": "ShoeL.glb",
+      "triangulos": 1456,
+      "limite_4000": true,
+      "vertices_exportados": 1154,
+      "vertices_unidos_aprox": 756,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": false,
+      "pesos_invalidos_float": null,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "ShoeR",
+    "label": "Zapatilla derecha",
+    "category": "Calzado",
+    "file": "ShoeR.glb",
+    "source": "V47_shoe_R_shoe_R.glb",
+    "audit": {
+      "archivo": "ShoeR.glb",
+      "triangulos": 1456,
+      "limite_4000": true,
+      "vertices_exportados": 1154,
+      "vertices_unidos_aprox": 756,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": false,
+      "pesos_invalidos_float": null,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Bomber_Edition",
+    "label": "Bomber · Edition",
+    "category": "Urbano",
+    "file": "Bomber_Edition.glb",
+    "source": "Cerrado_bomber_V52_sin_texturas.glb + PBR original ZK_bomber_V42.glb / variante cromática",
+    "audit": {
+      "archivo": "Bomber_Edition.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 3104,
+      "vertices_unidos_aprox": 2002,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_bomber_V42.glb"
+  },
+  {
+    "key": "Varsity_Edition",
+    "label": "Varsity · Edition",
+    "category": "Urbano",
+    "file": "Varsity_Edition.glb",
+    "source": "Cerrado_varsity_V52_sin_texturas.glb + PBR original ZK_varsity_V42.glb / variante cromática",
+    "audit": {
+      "archivo": "Varsity_Edition.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 3428,
+      "vertices_unidos_aprox": 2014,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_varsity_V42.glb"
+  },
+  {
+    "key": "Jersey_Edition",
+    "label": "Camiseta fútbol · Edition",
+    "category": "Deporte",
+    "file": "Jersey_Edition.glb",
+    "source": "Cerrado_jersey_V52_sin_texturas.glb + PBR original ZK_jersey_V42.glb / variante cromática",
+    "audit": {
+      "archivo": "Jersey_Edition.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 2890,
+      "vertices_unidos_aprox": 1996,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_jersey_V42.glb"
+  },
+  {
+    "key": "Tee_Edition",
+    "label": "Oversize · Edition",
+    "category": "Urbano",
+    "file": "Tee_Edition.glb",
+    "source": "Cerrado_tee_V52_sin_texturas.glb + PBR original ZK_tee_V42.glb / variante cromática",
+    "audit": {
+      "archivo": "Tee_Edition.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 2890,
+      "vertices_unidos_aprox": 1996,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_tee_V42.glb"
+  },
+  {
+    "key": "Cargo_Edition",
+    "label": "Cargo baggy · Edition",
+    "category": "Urbano",
+    "file": "Cargo_Edition.glb",
+    "source": "Cerrado_cargo_V52_sin_texturas.glb + PBR original ZK_cargo_V43.glb / variante cromática",
+    "audit": {
+      "archivo": "Cargo_Edition.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_cargo_V43.glb"
+  },
+  {
+    "key": "Jogger_Edition",
+    "label": "Jogger · Edition",
+    "category": "Deporte",
+    "file": "Jogger_Edition.glb",
+    "source": "Cerrado_jogger_V52_sin_texturas.glb + PBR original ZK_jogger_V43.glb / variante cromática",
+    "audit": {
+      "archivo": "Jogger_Edition.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_jogger_V43.glb"
+  },
+  {
+    "key": "Shorts_Edition",
+    "label": "Shorts · Edition",
+    "category": "Deporte",
+    "file": "Shorts_Edition.glb",
+    "source": "Cerrado_shorts_V52_sin_texturas.glb + PBR original ZK_shorts_V43.glb / variante cromática",
+    "audit": {
+      "archivo": "Shorts_Edition.glb",
+      "triangulos": 3488,
+      "limite_4000": true,
+      "vertices_exportados": 2380,
+      "vertices_unidos_aprox": 1742,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    },
+    "texture_source": "ZK_shorts_V43.glb"
+  },
+  {
+    "key": "Cargo_STACK",
+    "label": "Cargo · Stacked Sand",
+    "category": "Atelier / pantalones",
+    "file": "Cargo_STACK.glb",
+    "source": "Cargo.glb / Beta14 deformación en reposo",
+    "audit": {
+      "archivo": "Cargo_STACK.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Cargo_Edition_WIDE",
+    "label": "Cargo · Wide Olive",
+    "category": "Atelier / pantalones",
+    "file": "Cargo_Edition_WIDE.glb",
+    "source": "Cargo_Edition.glb / Beta14 deformación en reposo",
+    "audit": {
+      "archivo": "Cargo_Edition_WIDE.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Jogger_TAPER",
+    "label": "Jogger · Taper Navy",
+    "category": "Atelier / pantalones",
+    "file": "Jogger_TAPER.glb",
+    "source": "Jogger.glb / Beta14 deformación en reposo",
+    "audit": {
+      "archivo": "Jogger_TAPER.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Jogger_Edition_STACK",
+    "label": "Jogger · Stacked Wine",
+    "category": "Atelier / pantalones",
+    "file": "Jogger_Edition_STACK.glb",
+    "source": "Jogger_Edition.glb / Beta14 deformación en reposo",
+    "audit": {
+      "archivo": "Jogger_Edition_STACK.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Tee_ATELIER",
+    "label": "Tee · Atelier Print",
+    "file": "Tee_ATELIER.glb",
+    "category": "Atelier / estampado",
+    "source": "Tee / Beta15 color UV",
+    "audit": {
+      "archivo": "Tee_ATELIER.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 2890,
+      "vertices_unidos_aprox": 1996,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Varsity_ATELIER",
+    "label": "Varsity · Atelier Crest",
+    "file": "Varsity_ATELIER.glb",
+    "category": "Atelier / estampado",
+    "source": "Varsity / Beta15 color UV",
+    "audit": {
+      "archivo": "Varsity_ATELIER.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 3428,
+      "vertices_unidos_aprox": 2014,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Cargo_ATELIER",
+    "label": "Cargo · Atelier Wear",
+    "file": "Cargo_ATELIER.glb",
+    "category": "Atelier / estampado",
+    "source": "Cargo_STACK / Beta15 color UV",
+    "audit": {
+      "archivo": "Cargo_ATELIER.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Varsity_THREAD_PBR",
+    "label": "Varsity · bordado PBR",
+    "file": "Varsity_THREAD_PBR.glb",
+    "category": "Atelier / relieve PBR",
+    "source": "Varsity_ATELIER / Beta16",
+    "audit": {
+      "archivo": "Varsity_THREAD_PBR.glb",
+      "triangulos": 4000,
+      "limite_4000": true,
+      "vertices_exportados": 3428,
+      "vertices_unidos_aprox": 2014,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Cargo_WEAR_PBR",
+    "label": "Cargo · fibras PBR",
+    "file": "Cargo_WEAR_PBR.glb",
+    "category": "Atelier / relieve PBR",
+    "source": "Cargo_ATELIER / Beta16",
+    "audit": {
+      "archivo": "Cargo_WEAR_PBR.glb",
+      "triangulos": 3760,
+      "limite_4000": true,
+      "vertices_exportados": 2680,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Cargo_TEAR",
+    "label": "Cargo · rotura real",
+    "category": "Atelier / roturas",
+    "file": "Cargo_TEAR.glb",
+    "source": "ZK_Beta17_Cargo_Tear.glb",
+    "audit": {
+      "archivo": "Cargo_TEAR.glb",
+      "triangulos": 3764,
+      "limite_4000": true,
+      "vertices_exportados": 2752,
+      "vertices_unidos_aprox": 1882,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": true,
+      "pesos_invalidos_float": 0,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Pleated_ACADEMY",
+    "label": "Falda plisada Academy",
+    "category": "Elegante",
+    "file": "Pleated_ACADEMY.glb",
+    "source": "ZK_Beta21_ACADEMY.glb",
+    "audit": {
+      "archivo": "Pleated_ACADEMY.glb",
+      "triangulos": 3696,
+      "limite_4000": true,
+      "vertices_exportados": 7392,
+      "vertices_unidos_aprox": 1848,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": false,
+      "pesos_invalidos_float": null,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Pleated_NOIR",
+    "label": "Falda plisada Noir",
+    "category": "Elegante",
+    "file": "Pleated_NOIR.glb",
+    "source": "ZK_Beta21_NOIR.glb",
+    "audit": {
+      "archivo": "Pleated_NOIR.glb",
+      "triangulos": 3080,
+      "limite_4000": true,
+      "vertices_exportados": 6160,
+      "vertices_unidos_aprox": 1540,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": false,
+      "pesos_invalidos_float": null,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  },
+  {
+    "key": "Pleated_SEOUL",
+    "label": "Falda plisada Seoul",
+    "category": "K-pop",
+    "file": "Pleated_SEOUL.glb",
+    "source": "ZK_Beta21_SEOUL.glb",
+    "audit": {
+      "archivo": "Pleated_SEOUL.glb",
+      "triangulos": 3696,
+      "limite_4000": true,
+      "vertices_exportados": 7392,
+      "vertices_unidos_aprox": 1848,
+      "bordes_abiertos": 0,
+      "aristas_no_manifold": 0,
+      "aristas_orientacion_inconsistente": 0,
+      "triangulos_degenerados": 0,
+      "uv_degeneradas": 0,
+      "uv_fuera_0_1": 0,
+      "hermeticidad_local": true,
+      "rig_presente": false,
+      "pesos_invalidos_float": null,
+      "nombres_jaula_detectados": [],
+      "texturas_png_dimensiones": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ]
+      ],
+      "validacion_oficial": false
+    }
+  }
+]
