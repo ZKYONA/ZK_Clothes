@@ -1,0 +1,40 @@
+{
+  "version": "0.37",
+  "python_passed": 244,
+  "new_tests": 20,
+  "by_suite": {
+    "test_caging": 20,
+    "test_clearance": 22,
+    "test_clearance_repair": 22,
+    "test_fbx_package": 15,
+    "test_fit": 18,
+    "test_landmark_fit": 20,
+    "test_pattern_quality": 24,
+    "test_photo_adaptive": 20,
+    "test_pose_audit": 20,
+    "test_preparation": 21,
+    "test_skinning": 22,
+    "test_weight_refine": 20
+  },
+  "glb_sha256_unchanged": 32,
+  "native_blender_executed": false,
+  "native_roblox_executed": false,
+  "lua_rerun": false,
+  "synthetic_case": {
+    "vertices": 3,
+    "edges": 2,
+    "locked": 0,
+    "changed": 3,
+    "energy_before": 2,
+    "energy_after": 0.18000000000000005,
+    "accepted_iterations": 1,
+    "energy_history": [
+      2,
+      0.18000000000000005
+    ],
+    "max_change": 0.35,
+    "max_influences": 2,
+    "pose_validated": false
+  },
+  "scope": "weight graph smoothing, not pose optimization"
+}
