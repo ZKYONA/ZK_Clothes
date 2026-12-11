@@ -1,0 +1,27 @@
+test_audit_pass (__main__.Tests.test_audit_pass) ... ok
+test_bad_tolerance (__main__.Tests.test_bad_tolerance) ... ok
+test_body_penetration (__main__.Tests.test_body_penetration) ... ok
+test_edge (__main__.Tests.test_edge) ... ok
+test_face (__main__.Tests.test_face) ... ok
+test_inside (__main__.Tests.test_inside) ... ok
+test_inverted (__main__.Tests.test_inverted) ... ok
+test_loose (__main__.Tests.test_loose) ... ok
+test_midpoint (__main__.Tests.test_midpoint) ... ok
+test_nan (__main__.Tests.test_nan) ... ok
+test_no_refs (__main__.Tests.test_no_refs) ... ok
+test_open (__main__.Tests.test_open) ... ok
+test_outer_failure (__main__.Tests.test_outer_failure) ... ok
+test_outside (__main__.Tests.test_outside) ... ok
+test_overlap (__main__.Tests.test_overlap) ... ok
+test_preserve (__main__.Tests.test_preserve) ... ok
+test_scale (__main__.Tests.test_scale) ... ok
+test_single (__main__.Tests.test_single) ... ok
+test_tolerance (__main__.Tests.test_tolerance) ... ok
+test_translation (__main__.Tests.test_translation) ... ok
+test_union (__main__.Tests.test_union) ... ok
+test_vertex (__main__.Tests.test_vertex) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.027s
+
+OK

@@ -1,0 +1,20 @@
+test_bad_name (__main__.TestFBX.test_bad_name) ... ok
+test_bad_version (__main__.TestFBX.test_bad_version) ... ok
+test_empty_name (__main__.TestFBX.test_empty_name) ... ok
+test_existing_preserved (__main__.TestFBX.test_existing_preserved) ... ok
+test_hash (__main__.TestFBX.test_hash) ... ok
+test_invalid_magic (__main__.TestFBX.test_invalid_magic) ... ok
+test_manifest (__main__.TestFBX.test_manifest) ... ok
+test_names (__main__.TestFBX.test_names) ... ok
+test_no_file (__main__.TestFBX.test_no_file) ... ok
+test_options (__main__.TestFBX.test_options) ... ok
+test_report_failure (__main__.TestFBX.test_report_failure) ... ok
+test_truncated (__main__.TestFBX.test_truncated) ... ok
+test_utf8_long_name (__main__.TestFBX.test_utf8_long_name) ... ok
+test_version (__main__.TestFBX.test_version) ... ok
+test_writer_failure (__main__.TestFBX.test_writer_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.007s
+
+OK

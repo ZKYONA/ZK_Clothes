@@ -1,0 +1,29 @@
+test_bad_passes (__main__.PatternTests.test_bad_passes) ... ok
+test_budget_reduction (__main__.PatternTests.test_budget_reduction) ... ok
+test_clockwise (__main__.PatternTests.test_clockwise) ... ok
+test_concave (__main__.PatternTests.test_concave) ... ok
+test_crossed_rejected (__main__.PatternTests.test_crossed_rejected) ... ok
+test_density_two (__main__.PatternTests.test_density_two) ... ok
+test_density_zero (__main__.PatternTests.test_density_zero) ... ok
+test_deterministic (__main__.PatternTests.test_deterministic) ... ok
+test_image_silhouette (__main__.PatternTests.test_image_silhouette) ... ok
+test_narrow (__main__.PatternTests.test_narrow) ... ok
+test_pair_seams (__main__.PatternTests.test_pair_seams) ... ok
+test_square (__main__.PatternTests.test_square) ... ok
+test_tee (__main__.PatternTests.test_tee) ... ok
+test_template_crop (__main__.PatternTests.test_template_crop) ... ok
+test_template_jersey (__main__.PatternTests.test_template_jersey) ... ok
+test_template_longsleeve (__main__.PatternTests.test_template_longsleeve) ... ok
+test_template_maxi (__main__.PatternTests.test_template_maxi) ... ok
+test_template_oversize (__main__.PatternTests.test_template_oversize) ... ok
+test_template_shorts (__main__.PatternTests.test_template_shorts) ... ok
+test_template_skirt (__main__.PatternTests.test_template_skirt) ... ok
+test_template_sweater (__main__.PatternTests.test_template_sweater) ... ok
+test_template_tunic (__main__.PatternTests.test_template_tunic) ... ok
+test_template_vest (__main__.PatternTests.test_template_vest) ... ok
+test_triangle (__main__.PatternTests.test_triangle) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.913s
+
+OK

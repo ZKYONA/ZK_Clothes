@@ -1,0 +1,25 @@
+test_anisotropic (__main__.Fit.test_anisotropic) ... ok
+test_bad_limit (__main__.Fit.test_bad_limit) ... ok
+test_bad_source (__main__.Fit.test_bad_source) ... ok
+test_chunk (__main__.Fit.test_chunk) ... ok
+test_collapse (__main__.Fit.test_collapse) ... ok
+test_coverage (__main__.Fit.test_coverage) ... ok
+test_duplicate_source (__main__.Fit.test_duplicate_source) ... ok
+test_duplicate_target (__main__.Fit.test_duplicate_target) ... ok
+test_four_markers (__main__.Fit.test_four_markers) ... ok
+test_identity (__main__.Fit.test_identity) ... ok
+test_interpolate_markers (__main__.Fit.test_interpolate_markers) ... ok
+test_mismatch (__main__.Fit.test_mismatch) ... ok
+test_nan (__main__.Fit.test_nan) ... ok
+test_nonlinear (__main__.Fit.test_nonlinear) ... ok
+test_reflection (__main__.Fit.test_reflection) ... ok
+test_report (__main__.Fit.test_report) ... ok
+test_rotate (__main__.Fit.test_rotate) ... ok
+test_scale (__main__.Fit.test_scale) ... ok
+test_stretch (__main__.Fit.test_stretch) ... ok
+test_translate (__main__.Fit.test_translate) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.024s
+
+OK

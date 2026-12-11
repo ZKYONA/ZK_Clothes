@@ -1,0 +1,23 @@
+test_anisotropic (__main__.FitTests.test_anisotropic) ... ok
+test_clearance_fixed (__main__.FitTests.test_clearance_fixed) ... ok
+test_clearance_scaled (__main__.FitTests.test_clearance_scaled) ... ok
+test_degenerate (__main__.FitTests.test_degenerate) ... ok
+test_guard_collapse (__main__.FitTests.test_guard_collapse) ... ok
+test_guard_identity (__main__.FitTests.test_guard_identity) ... ok
+test_guard_shrink (__main__.FitTests.test_guard_shrink) ... ok
+test_guard_stretch (__main__.FitTests.test_guard_stretch) ... ok
+test_guard_translation (__main__.FitTests.test_guard_translation) ... ok
+test_guard_zero_opened (__main__.FitTests.test_guard_zero_opened) ... ok
+test_identity (__main__.FitTests.test_identity) ... ok
+test_invalid_indices (__main__.FitTests.test_invalid_indices) ... ok
+test_mismatched (__main__.FitTests.test_mismatched) ... ok
+test_multitriangle (__main__.FitTests.test_multitriangle) ... ok
+test_negative_offset (__main__.FitTests.test_negative_offset) ... ok
+test_nonfinite (__main__.FitTests.test_nonfinite) ... ok
+test_rotation (__main__.FitTests.test_rotation) ... ok
+test_translation (__main__.FitTests.test_translation) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.016s
+
+OK

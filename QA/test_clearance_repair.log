@@ -1,0 +1,27 @@
+test_boundary (__main__.RepairTests.test_boundary) ... ok
+test_cap (__main__.RepairTests.test_cap) ... ok
+test_clear (__main__.RepairTests.test_clear) ... ok
+test_guard_actual (__main__.RepairTests.test_guard_actual) ... ok
+test_guard_degenerate (__main__.RepairTests.test_guard_degenerate) ... ok
+test_guard_unchanged (__main__.RepairTests.test_guard_unchanged) ... ok
+test_guard_wrong_shape (__main__.RepairTests.test_guard_wrong_shape) ... ok
+test_improve (__main__.RepairTests.test_improve) ... ok
+test_inner_ok (__main__.RepairTests.test_inner_ok) ... ok
+test_invalid_limit (__main__.RepairTests.test_invalid_limit) ... ok
+test_invalid_ratio (__main__.RepairTests.test_invalid_ratio) ... ok
+test_inverted_body (__main__.RepairTests.test_inverted_body) ... ok
+test_limit (__main__.RepairTests.test_limit) ... ok
+test_midpoint_no_false_success (__main__.RepairTests.test_midpoint_no_false_success) ... ok
+test_missing_body (__main__.RepairTests.test_missing_body) ... ok
+test_nan (__main__.RepairTests.test_nan) ... ok
+test_open_body (__main__.RepairTests.test_open_body) ... ok
+test_original (__main__.RepairTests.test_original) ... ok
+test_outer_guard (__main__.RepairTests.test_outer_guard) ... ok
+test_outer_ok (__main__.RepairTests.test_outer_ok) ... ok
+test_scale (__main__.RepairTests.test_scale) ... ok
+test_translation (__main__.RepairTests.test_translation) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.241s
+
+OK
