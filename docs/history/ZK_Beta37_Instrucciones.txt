@@ -1,0 +1,12 @@
+ZK CLOTHES / STUDIO DUO · BETA 0.37
+
+1. Instalar ZK_Fashion_Studio_Blender_Beta37.zip desde Preferencias > Add-ons > Install from Disk, en Blender 4.2 o posterior (compatibilidad nativa aún sin comprobar). Desactivar versiones anteriores.
+2. Abrir View3D > Sidebar > ZK Fashion > Ajuste. Seleccionar una prenda con un único modificador Armature, pesos normalizados de 1–4 huesos por vértice y sin grupos ajenos al rig ni grupos bloqueados.
+3. Abrir 06A · Refinado de pesos. Intensidad inicial 0.35, 5 iteraciones, cambio máximo 0.35 (distancia de variación total: mitad de la suma de cambios absolutos). Para fijar vértices, seleccionarlos en Edit Mode, regresar a Object Mode y activar Proteger vértices seleccionados.
+4. Ejecutar Suavizar pesos (copia protegida). Si no existe una mejora dentro de los límites, no se crea copia. Si se acepta, aparece una copia _ZK_WEIGHTS. Consultar ZK_RefinadoPesos.json en Text Editor.
+5. Revisar visualmente la copia y usar 06B · Auditoría de deformación y 07B · Penetración y cobertura en poses de prueba. El refinado minimiza diferencias de pesos en aristas; no garantiza una mejor deformación real, ni corrige colisiones en movimiento.
+6. El complemento Roblox Studio 0.3 es el mismo de la versión anterior. Usar su auditor y el proceso oficial de importación/validación.
+
+QA: extraer el ZIP de Blender y la carpeta QA del paquete Duo en el mismo directorio. Ejecutar python QA/test_weight_refine.py. Las suites requieren Python y NumPy. Prueba nativa preparada, no ejecutada: blender -b --python QA/native_weight_refine_smoke.py -- /ruta/directorio_extraido
+
+Los 32 GLB originales no se modifican. No se ha ejecutado Blender ni Roblox Studio; no hay certificación de Marketplace.
