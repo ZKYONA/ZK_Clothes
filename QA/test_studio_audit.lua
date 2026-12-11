@@ -1,0 +1,21 @@
+local root=arg[1] or '.'
+local f=assert(io.open(root..'/studio_audit_core.lua'));local core=f:read('*a');f:close()
+local A=assert(load(core..'\nreturn Audit'))()
+local total=0
+local function test(name,fn) local ok,e=pcall(fn);if not ok then error(name..': '..tostring(e)) end;total=total+1;print('PASS '..name) end
+local function sample() return {name='Shirt',handle_count=1,handle_class='MeshPart',mesh_id='rbxassetid://1',attachment_count=1,unknown_type=false,scripts=0,extra_parts=0,wrap_count=1,inner_id='rbxassetid://2',outer_id='rbxassetid://3',enabled=true,anchored=false,can_collide=false,texture_present=true,rig='R15',body_targets=15} end
+local function check(changes,code,level,mode)
+ local s=sample();for k,v in pairs(changes) do s[k]=v end
+ local r=A.evaluate(s,mode or 'layered');for _,i in ipairs(r.issues) do if i.code==code and i.level==level then return end end;error('missing '..code)
+end
+test('clean candidate not certified',function() local r=A.evaluate(sample(),'layered');assert(r.status=='STRUCTURE_REVIEW' and r.errors==0 and not r.official_validation and not r.geometry_verified and not r.pose_verified) end)
+for _,t in ipairs({
+ {'missing handle',{handle_count=0},'HANDLE_COUNT','ERROR'}, {'duplicate handle',{handle_count=2},'HANDLE_COUNT','ERROR'}, {'wrong handle',{handle_class='Part'},'HANDLE_CLASS','ERROR'}, {'missing mesh',{mesh_id=''},'MESH_ID','WARN'}, {'attachment count',{attachment_count=0},'ATTACHMENTS','WARN'}, {'unknown type',{unknown_type=true},'ACCESSORY_TYPE','WARN'}, {'script',{scripts=1},'SCRIPTS','ERROR'}, {'extra part',{extra_parts=1},'EXTRA_PARTS','WARN'}, {'double wrap',{wrap_count=2},'WRAP_COUNT','ERROR'}, {'missing wrap',{wrap_count=0},'WRAP_MISSING','ERROR'}, {'inner ID',{inner_id=''},'INNER_ID','WARN'}, {'outer ID',{outer_id=''},'OUTER_ID','WARN'}, {'disabled',{enabled=false},'WRAP_DISABLED','ERROR'}, {'R6',{rig='R6'},'R6_LAYERED','ERROR'}, {'rigid mismatch',{},'MODE_MISMATCH','ERROR','rigid'}, {'anchored',{anchored=true},'ANCHORED','WARN'}, {'collide',{can_collide=true},'COLLIDE','WARN'}, {'texture',{texture_present=false},'TEXTURE','WARN'}, {'body cage',{body_targets=0},'BODY_CAGES','WARN'} }) do test(t[1],function() check(t[2],t[3],t[4],t[5]) end) end
+test('rigid candidate',function() local s=sample();s.wrap_count=0;assert(A.evaluate(s,'rigid').status=='STRUCTURE_REVIEW') end)
+test('warning status',function() local s=sample();s.attachment_count=0;assert(A.evaluate(s,'layered').status=='REVIEW_REQUIRED') end)
+test('blocked overrides warning',function() local s=sample();s.attachment_count=0;s.scripts=1;local r=A.evaluate(s,'layered');assert(r.status=='BLOCKED_LOCAL' and r.errors==1 and r.warnings==1) end)
+test('unknown enabled',function() local s=sample();s.enabled=nil;assert(A.evaluate(s,'layered').issues[1].code=='WRAP_UNKNOWN') end)
+local function m() return {schema='zk.fbx.package.1',status='EXPORTED_CANDIDATE',file='Accessory.fbx',file_info={bytes=100,sha256=string.rep('a',64),fbx_version=7400},garment='Shirt',armature='Rig',cages={'Shirt_InnerCage','Shirt_OuterCage'},official_validation=false,native_roundtrip_verified=false,geometry={accepted=true},weights={},cage_uv_topology_sha256=string.rep('f',64)} end
+test('manifest remains unverified',function() local r=assert(A.manifest(m()));assert(r.garment=='Shirt' and not r.source_verified and not r.official_validation) end)
+for _,t in ipairs({{'schema',function(d)d.schema='bad'end},{'status',function(d)d.status='PASS'end},{'file',function(d)d.file='other.fbx'end},{'hash nonhex',function(d)d.file_info.sha256=string.rep('z',64)end},{'hash short',function(d)d.file_info.sha256='abc'end},{'bytes',function(d)d.file_info.bytes=63 end},{'version',function(d)d.file_info.fbx_version=9000 end},{'cage names',function(d)d.cages[1]='bad'end},{'official flag',function(d)d.official_validation=true end},{'roundtrip flag',function(d)d.native_roundtrip_verified=true end},{'geometry',function(d)d.geometry.accepted=false end},{'missing weights',function(d)d.weights=nil end},{'topology hash',function(d)d.cage_uv_topology_sha256='bad'end}}) do test('manifest reject '..t[1],function() local d=m();t[2](d);local r,e=A.manifest(d);assert(not r and e) end) end
+print('TOTAL '..total)
