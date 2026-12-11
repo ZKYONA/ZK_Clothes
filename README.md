@@ -5,13 +5,13 @@ Estudio de creación de ropa 3D para Roblox, con complementos separados para Ble
 **Versión de referencia:** Beta 0.37 (Blender) y Beta 0.3 (Roblox Studio).
 
 ## Estado de migración
-**Migración parcial: el complemento Roblox Studio 0.3 ya está íntegro; el complemento Blender todavía no está completo.** Contexto y documentación publicados. Se verificaron contra la Beta 0.37 los hashes Git de 13 módulos Python y 8 archivos de pruebas originales. Las ocho suites publicadas reúnen 156 casos; el paquete completo se volvió a ejecutar localmente con 244/244 pruebas satisfactorias.
+**Migración parcial: el complemento Roblox Studio 0.3 ya está íntegro; el complemento Blender todavía no está completo.** Contexto y documentación publicados. Se verificaron contra la Beta 0.37 los hashes Git de 20 módulos Python y 10 archivos de pruebas originales. Las diez suites publicadas reúnen 200 casos; el paquete completo se volvió a ejecutar localmente con 244/244 pruebas satisfactorias.
 
-Módulos disponibles: core, fit, landmark_fit, skinning, weight_refine, photo_mask, photo_adaptive, pattern_quality, pose_audit, preparation, caging, clearance y fbx_package.
+Módulos disponibles: core, fit, landmark_fit, skinning, weight_refine, photo_mask, photo_adaptive, pattern_quality, pose_audit, preparation, caging, clearance, fbx_package, intersections, clearance_repair, weight_refine_ui, clearance_ui, clearance_repair_ui, fit_ui y caging_ui.
 
-Se incorporaron además los dos archivos originales del complemento Roblox Studio y sus tres archivos Lua de auditoría y pruebas. Los 26 archivos originales migrados tienen hashes Git idénticos al paquete Beta 0.37. Se reejecutaron localmente los 38 casos del auditor en Lua 5.4: 38/38 satisfactorios.
+Se incorporaron además los dos archivos originales del complemento Roblox Studio y sus tres archivos Lua de auditoría y pruebas. Los 35 archivos originales migrados tienen hashes Git idénticos al paquete Beta 0.37. Se reejecutaron localmente los 38 casos del auditor en Lua 5.4: 38/38 satisfactorios.
 
-Faltan 49 módulos Python, los 32 GLB, imágenes, plantillas, materiales y archivos de QA e historial restantes. La migración se considerará completa solo al verificar todos los archivos del manifiesto original. La beta completa está en el paquete de migración; no confundir con este subconjunto.
+Faltan 42 módulos Python, los 32 GLB, imágenes, plantillas, materiales y archivos de QA e historial restantes. La migración se considerará completa solo al verificar todos los archivos del manifiesto original. La beta completa está en el paquete de migración; no confundir con este subconjunto.
 
 ## Completar la migración
 
