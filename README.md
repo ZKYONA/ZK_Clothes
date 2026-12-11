@@ -6,11 +6,15 @@ Estudio de creación de ropa 3D para Roblox, con complementos separados para Ble
 
 ## Estado de migración
 
-**Migración completa: 231/231 archivos originales presentes e íntegros.** Los 62 módulos Python, los 32 modelos GLB, las 63 imágenes, el plugin Roblox Studio, las 12 suites Python, los archivos Lua de auditoría, los scripts de pruebas nativas y el historial están publicados. [AGENTS.md](AGENTS.md) conserva el contexto de desarrollo.
+**Migración completa de la Beta 0.37 original a main.** Los 231 archivos del payload están presentes: 230 archivos con SHA-256 registrado y el propio manifiesto. Se conservan los 62 módulos Python, los 32 modelos GLB, las 63 imágenes, el catálogo, los complementos, las pruebas y la documentación histórica. Los recursos reconstruidos en la rama temporal fueron verificados por [GitHub Actions](https://github.com/ZKYONA/ZK_Clothes/actions/runs/48876422626); las entradas de main coinciden con el árbol verificado. El contexto de continuidad está en [AGENTS.md](AGENTS.md).
 
-Verificación del commit `ad4f813dbe00b632a88ca8868f7c338c4723149e`: los identificadores Git de los 231 blobs originales coinciden con los calculados a partir del ZIP original; se comprobó también el SHA-256 de las 230 entradas del manifiesto contra el ZIP. SHA-256 del inventario ordenado de rutas e identificadores Git: `ff385809f82cd4e6146331b4c2c4f2d9af8193a3fcdc7e0cf15eb623009f5697`.
+Verificación local de la copia original (Python 3.9+):
 
-Para repetir la verificación desde una copia local: `python tools/verify_inventory.py`. La migración de archivos está completa; la validación nativa en Blender y Roblox Studio y la aprobación de Marketplace siguen pendientes.
+```sh
+python tools/verify_inventory.py
+```
+
+El manifiesto es una referencia histórica de Beta 0.37; cambios legítimos en futuras versiones deberán documentarse. La integridad de archivos no equivale a validación nativa en Blender o Roblox Studio.
 
 ## Objetivo
 Crear prendas profesionales desde plantillas, dibujos y fotografías, con edición, materiales, adaptación corporal, rigging, jaulas, inspección y exportación. Destinos: ropa para experiencias y, cuando se cumplan los requisitos oficiales, catálogo Roblox. R6 y R15 requieren flujos distintos.
