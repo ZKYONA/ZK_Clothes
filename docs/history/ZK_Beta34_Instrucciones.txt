@@ -1,0 +1,13 @@
+ZK CLOTHES / BETA 0.34 — AUDITORÍA DE DEFORMACIÓN EN POSES
+
+Instalación: Blender 4.2+, Edit > Preferences > Add-ons > Install from Disk, seleccionar ZK_Fashion_Studio_Blender_Beta34.zip. Activar ZK Fashion Studio. View3D > Sidebar > ZK Fashion > Ajuste.
+
+1. Seleccionar una prenda riggeada con un único modificador Armature visible, sin shape keys. El rig debe estar en Pose Position. Usar Object Mode.
+2. Posar el rig o preparar una animación. En 06B · Auditoría de deformación elegir pose actual o un rango de fotogramas (máx. 32 muestras, incluyendo el último fotograma). No genera animaciones por sí solo.
+3. Definir umbrales de estiramiento (1,5 por defecto) y compresión (0,5). El área de triángulos se controla con factores fijos de 0,25 y 2,5. Son heurísticas de diagnóstico, no requisitos oficiales de Roblox.
+4. Pulsar Auditar deformación en poses. Revisar ZK_Poses.json en Text Editor: resumen, fotogramas con alertas, índices de aristas/triángulos y vértices afectados, factores de deformación y triángulos colapsados. La triangulación es la de la malla de reposo. La medida está en coordenadas locales de la prenda; no incluye escala global del objeto.
+5. Ajustar pesos manualmente donde sea necesario. El operador no modifica la geometría, los pesos ni el rig; al usar un rango restaura el fotograma y subfotograma originales. Ejecutar en una copia de una escena sin manejadores con efectos externos. No comprueba colisiones, inversiones, clipping, cobertura de jaulas ni aprobación del catálogo. Solo evalúa las muestras elegidas.
+
+Prueba nativa preparada, no ejecutada: extraer el ZIP en una carpeta, y ejecutar blender --background --factory-startup --python QA/native_pose_smoke.py -- /ruta/a/carpeta/extraida (que contiene zk_fashion). El script se incluye en el ZIP Duo. Blender y Roblox Studio no están instalados en el entorno de desarrollo.
+
+20 pruebas nuevas + 160 regresiones Python ejecutadas. Las 38 pruebas Lua de la Beta 0.30 son históricas, no se repitieron. El plugin Roblox 0.3 y los 32 GLB se conservan. Para instalación del plugin Roblox consultar las instrucciones anteriores incluidas.

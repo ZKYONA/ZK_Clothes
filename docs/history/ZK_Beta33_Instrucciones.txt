@@ -1,0 +1,11 @@
+ZK CLOTHES / BETA 0.33 — AJUSTE POR MARCADORES
+
+Instalación: en Blender 4.2 o posterior, Edit > Preferences > Add-ons > Install from Disk. Instalar ZK_Fashion_Studio_Blender_Beta33.zip y activar ZK Fashion Studio. En View3D > Sidebar > ZK Fashion > Ajuste.
+
+1. Importar prenda y dos cuerpos estáticos en pose de referencia. El origen debe estar alineado con la prenda. No aplicar modificadores destructivamente a los originales: usar copias estáticas.
+2. Crear grupos de vértices con idénticos nombres en ambos cuerpos: ZK_FIT_HombroIzq, ZK_FIT_HombroDer, ZK_FIT_CaderaIzq, ZK_FIT_CaderaDer, ZK_FIT_Pecho, ZK_FIT_Espalda, etc. Cada grupo debe contener exactamente un vértice con peso positivo. Usar de 4 a 64 pares, preferiblemente 12–24 distribuidos en las tres dimensiones y cerca de la zona cubierta. Los puntos deben representar la misma posición anatómica, no el mismo índice.
+3. Seleccionar la prenda estática sin rig, pesos, shape keys, modificadores, normales personalizadas, padre ni restricciones. Asignar cuerpos origen/destino en Ajuste. Establecer radio de superficie, límite de cambio de arista y cobertura de marcadores.
+4. Pulsar Adaptar con marcadores (topologías distintas). Se crea una copia _ZK_LANDMARK_FIT si pasa los controles. El informe ZK_Ajuste.json aparece como bloque de texto de Blender. El ajuste antiguo para topología idéntica permanece disponible.
+5. Inspeccionar silueta, holgura, penetraciones, cruces, pesos y jaulas. El método por marcadores no preserva exactamente la distancia normal a la superficie ni garantiza una adaptación R6/R15 universal. El ajuste integrado de preparación todavía usa el método anterior. No publicar sin validación nativa.
+
+Pruebas: 20 pruebas nuevas y 140 pruebas Python previas ejecutadas; 38 pruebas Lua históricas del plugin Roblox 0.3 sin cambios (no repetidas aquí). Blender/Roblox Studio no están disponibles en este entorno. No constituye certificación de catálogo.

@@ -1,0 +1,7 @@
+ZK CLOTHES · BETA 0.32 — Foto con fondo de gradiente
+1. Extrae el ZIP Duo. Instala ZK_Fashion_Studio_Blender_Beta32.zip como complemento en Blender 4.2+. Deshabilita la versión previa. No instales directamente el ZIP Duo.
+2. En View3D > ZK Fashion > Imagen, elige Máscara: Foto: fondo con gradiente. Usa una fotografía aislada, con margen visible alrededor de toda la prenda, fondo liso e iluminación aproximadamente lineal. No uses imágenes de personas vistiendo ropa, fondos complejos o prendas recortadas.
+3. Ajusta distancia RGB de fondo (recomendación inicial 0.12; el valor anterior se conserva), máximo de puntos, tolerancia y ancho. Activa Guardar máscara en proyecto. Importa la foto y revisa la máscara y curva antes de convertirla en panel.
+4. El modelo estima un plano de color RGB por canal a partir del borde y segmenta el fondo conectado al borde. Rechaza bordes incompatibles y máscaras vacías. No es IA semántica; sombras, texturas o falta de contraste pueden causar errores. El trazado aún rechaza agujeros, contactos diagonales y contornos ambiguos.
+5. Puedes editar la curva y usar Silueta editada → panel, o las herramientas existentes de sugerencia de aberturas, confección y perfil lateral. No se infieren costuras, volumen, material ni parte trasera de una única foto.
+6. Las 20 pruebas nuevas son sintéticas; regresiones Python y Lua incluidas en QA. No se ha ejecutado Blender ni Studio de forma nativa. Los 32 GLB originales permanecen intactos. Roblox Studio 0.3 sin cambios; consulta instrucciones Beta30.
