@@ -1,0 +1,27 @@
+{
+  "version": "0.36",
+  "python_passed": 224,
+  "new_tests": 22,
+  "by_suite": {
+    "test_clearance_repair": 22,
+    "test_fit": 18,
+    "test_pose_audit": 20,
+    "test_clearance": 22,
+    "test_preparation": 21,
+    "test_fbx_package": 15,
+    "test_pattern_quality": 24,
+    "test_landmark_fit": 20,
+    "test_photo_adaptive": 20,
+    "test_caging": 20,
+    "test_skinning": 22
+  },
+  "glb_sha256_unchanged": 32,
+  "native_blender_executed": false,
+  "native_roblox_executed": false,
+  "lua_rerun": false,
+  "synthetic_case": {
+    "body_failed_before": 7,
+    "body_failed_after": 0
+  },
+  "scope": "sampled static clearance only"
+}
