@@ -6,15 +6,11 @@ Estudio de creación de ropa 3D para Roblox, con complementos separados para Ble
 
 ## Estado de migración
 
-**Migración parcial de recursos binarios.** Los 62 módulos Python originales, el plugin Roblox Studio 0.3, los 12 archivos de pruebas Python (244 casos), los 3 archivos Lua de auditoría, las 9 pruebas nativas preparadas y la documentación histórica están publicados. El archivo [AGENTS.md](AGENTS.md) conserva el contexto y las instrucciones para continuar el desarrollo con otras IA.
+**Migración completa: 231/231 archivos originales presentes e íntegros.** Los 62 módulos Python, los 32 modelos GLB, las 63 imágenes, el plugin Roblox Studio, las 12 suites Python, los archivos Lua de auditoría, los scripts de pruebas nativas y el historial están publicados. [AGENTS.md](AGENTS.md) conserva el contexto de desarrollo.
 
-Auditoría del árbol de main frente al manifiesto original: **136/231 archivos presentes**, contando el propio manifiesto. Faltan 95 archivos originales (32 GLB, 63 PNG). El complemento Blender no debe considerarse íntegro mientras falten los recursos. Se verificaron los hashes Git de los 62 módulos Python y de los archivos de QA previamente migrados. 
+Verificación del commit `ad4f813dbe00b632a88ca8868f7c338c4723149e`: los identificadores Git de los 231 blobs originales coinciden con los calculados a partir del ZIP original; se comprobó también el SHA-256 de las 230 entradas del manifiesto contra el ZIP. SHA-256 del inventario ordenado de rutas e identificadores Git: `ff385809f82cd4e6146331b4c2c4f2d9af8193a3fcdc7e0cf15eb623009f5697`.
 
-La beta completa sigue conservada en el paquete de migración original. Validar tras la subida con `sha256sum -c docs/SHA256SUMS.txt` en Git Bash (desde la raíz). La comprobación de presencia por sí sola no sustituye la comprobación de hashes.
-
-## Completar la migración
-
-Extraer el paquete completo ZK_Clothes_GitHub_Beta37.zip, ejecutar PUBLICAR.cmd en Windows con Git instalado, y confirmar PUBLICAR. El script compara hashes, preserva archivos existentes, crea un commit sin force push y verifica que main remoto coincida. El manifiesto del paquete contiene 230 entradas SHA-256 más el propio manifiesto. No declarar completa la migración hasta comprobar todos esos archivos.
+Para repetir la verificación desde una copia local: `python tools/verify_inventory.py`. La migración de archivos está completa; la validación nativa en Blender y Roblox Studio y la aprobación de Marketplace siguen pendientes.
 
 ## Objetivo
 Crear prendas profesionales desde plantillas, dibujos y fotografías, con edición, materiales, adaptación corporal, rigging, jaulas, inspección y exportación. Destinos: ropa para experiencias y, cuando se cumplan los requisitos oficiales, catálogo Roblox. R6 y R15 requieren flujos distintos.
@@ -36,7 +32,7 @@ Prueba del auditor sin motor Roblox (Lua 5.4): `lua QA/test_studio_audit.lua QA`
 
 ## Pruebas Python
 
-Desde la raíz, ejecutar las suites publicadas; el conjunto completo requiere el resto de la migración:
+Desde la raíz, ejecutar las suites publicadas:
 ```sh
 python -m pip install numpy trimesh
 python -m unittest discover -s QA -p "test_*.py"
