@@ -1,0 +1,51 @@
+name: Assemble verified ZK Clothes Beta 0.37 assets
+on:
+  push:
+    branches: [zk-beta37-asset-transfer]
+    paths: ['.zk-transfer/READY']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Reassemble only missing original assets
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+          root = Path.cwd()
+          manifest = Path('docs/SHA256SUMS.txt')
+          for line in manifest.read_text(encoding='utf-8').splitlines():
+              sha, rel = line.split('  ', 1)
+              target = root / rel
+              if root not in target.resolve().parents:
+                  raise ValueError('Unsafe manifest path: ' + rel)
+              if not target.exists():
+                  if target.suffix.lower() not in {'.glb', '.png'}:
+                      raise ValueError('Missing non-asset: ' + rel)
+                  parts_dir = root / '.zk-transfer' / 'parts' / rel
+                  parts = sorted(parts_dir.glob('part-*'))
+                  if not parts:
+                      raise ValueError('No parts: ' + rel)
+                  if [p.name for p in parts] != [f'part-{i:03d}' for i in range(len(parts))]:
+                      raise ValueError('Missing part: ' + rel)
+                  data = b''.join(p.read_bytes() for p in parts)
+                  if hashlib.sha256(data).hexdigest() != sha:
+                      raise ValueError('Hash mismatch: ' + rel)
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(data)
+              if hashlib.sha256(target.read_bytes()).hexdigest() != sha:
+                  raise ValueError('Hash mismatch: ' + rel)
+          print('All 230 original manifest entries verified.')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- zk_fashion docs/history
+          if ! git diff --cached --quiet; then
+            git commit -m 'Assemble and verify original Beta 0.37 assets'
+            git push origin HEAD:zk-beta37-asset-transfer
+          fi
