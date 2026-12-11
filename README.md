@@ -5,13 +5,12 @@ Estudio de creación de ropa 3D para Roblox, con complementos separados para Ble
 **Versión de referencia:** Beta 0.37 (Blender) y Beta 0.3 (Roblox Studio).
 
 ## Estado de migración
-**Migración parcial: el complemento Roblox Studio 0.3 ya está íntegro; el complemento Blender todavía no está completo.** Contexto y documentación publicados. Se verificaron contra la Beta 0.37 los hashes Git de 20 módulos Python y 10 archivos de pruebas originales. Las diez suites publicadas reúnen 200 casos; el paquete completo se volvió a ejecutar localmente con 244/244 pruebas satisfactorias.
 
-Módulos disponibles: core, fit, landmark_fit, skinning, weight_refine, photo_mask, photo_adaptive, pattern_quality, pose_audit, preparation, caging, clearance, fbx_package, intersections, clearance_repair, weight_refine_ui, clearance_ui, clearance_repair_ui, fit_ui y caging_ui.
+**Migración parcial de recursos binarios.** Los 62 módulos Python originales, el plugin Roblox Studio 0.3, los 12 archivos de pruebas Python (244 casos), los 3 archivos Lua de auditoría, las 9 pruebas nativas preparadas y la documentación histórica están publicados. El archivo [AGENTS.md](AGENTS.md) conserva el contexto y las instrucciones para continuar el desarrollo con otras IA.
 
-Se incorporaron además los dos archivos originales del complemento Roblox Studio y sus tres archivos Lua de auditoría y pruebas. Los 35 archivos originales migrados tienen hashes Git idénticos al paquete Beta 0.37. Se reejecutaron localmente los 38 casos del auditor en Lua 5.4: 38/38 satisfactorios.
+Auditoría del árbol de main frente al manifiesto original: **136/231 archivos presentes**, contando el propio manifiesto. Faltan 95 archivos originales (32 GLB, 63 PNG). El complemento Blender no debe considerarse íntegro mientras falten los recursos. Se verificaron los hashes Git de los 62 módulos Python y de los archivos de QA previamente migrados. 
 
-Faltan 42 módulos Python, los 32 GLB, imágenes, plantillas, materiales y archivos de QA e historial restantes. La migración se considerará completa solo al verificar todos los archivos del manifiesto original. La beta completa está en el paquete de migración; no confundir con este subconjunto.
+La beta completa sigue conservada en el paquete de migración original. Validar tras la subida con `sha256sum -c docs/SHA256SUMS.txt` en Git Bash (desde la raíz). La comprobación de presencia por sí sola no sustituye la comprobación de hashes.
 
 ## Completar la migración
 
@@ -20,7 +19,7 @@ Extraer el paquete completo ZK_Clothes_GitHub_Beta37.zip, ejecutar PUBLICAR.cmd 
 ## Objetivo
 Crear prendas profesionales desde plantillas, dibujos y fotografías, con edición, materiales, adaptación corporal, rigging, jaulas, inspección y exportación. Destinos: ropa para experiencias y, cuando se cumplan los requisitos oficiales, catálogo Roblox. R6 y R15 requieren flujos distintos.
 
-## Estructura de la versión completa (pendiente de migración)
+## Estructura del proyecto
 - `zk_fashion/`: complemento Blender, 62 módulos Python, biblioteca de modelos, materiales y miniaturas.
 - `roblox/`: código Lua y modelo de plugin RBXMX.
 - `QA/`: pruebas Python/Lua y scripts de prueba nativa.
