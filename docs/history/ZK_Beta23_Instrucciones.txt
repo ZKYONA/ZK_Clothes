@@ -1,0 +1,10 @@
+ZK CLOTHES — BETA 0.23 | INSPECCIÓN DE MALLA
+Instala ZK_Fashion_Studio_Blender_Beta23.zip en Blender 4.2+ mediante Edit > Preferences > Add-ons > Install from Disk. Retira la versión anterior. El ZIP Duo contiene también el plugin Roblox 0.2 sin cambios; no se instala directamente en Blender.
+View3D > N > ZK Fashion > Exportar > Cruces de geometría.
+1. Selecciona una malla en Object Mode y ejecuta Detectar y clasificar contactos.
+2. Escoge Prioridad de selección: cruce transversal en misma pieza, cruce transversal entre piezas, otros contactos o todos.
+3. Seleccionar caras en conflicto vuelve a escanear y entra en Edit Mode con las caras afectadas seleccionadas. No cambia la geometría; requiere malla de usuario único. Puedes editar manualmente y volver a escanear.
+4. Copia limpia elimina exclusivamente aristas sin caras y vértices aislados en una copia estática sin modificadores, pesos ni shape keys. No resuelve cruces, no fusiona UV ni borra caras. No se crea copia si no hay elementos sueltos. No se ha ejecutado nativamente este operador.
+5. Informe ZK_Contactos.json en Text Editor. Incluye índices, clases, ejemplos, límites y alcance.
+Método: componentes por aristas con posiciones cuantizadas; cruces transversales cuando ambos triángulos atraviesan el plano del otro y el detector indica contacto. Es una clasificación geométrica heurística, no distingue por sí sola el contacto intencional ni garantiza ausencia de intersecciones. Excluye triángulos que comparten una posición cuantizada; analiza malla base en reposo, hasta 30.000 triángulos y 100.000 pares candidatos. INCOMPLETE prevalece al alcanzar el límite.
+Resultados: 25 comprobaciones sintéticas superadas; 32 GLB auditados y conservados por SHA-256. 27 modelos con cruces transversales en misma pieza, 21 entre piezas, 4 sin contactos detectados. Las categorías pueden solaparse. No se repararon las mallas de biblioteca. Se conservan los 10 patrones anteriores. Sin pruebas nativas Blender/Roblox; jaulas, rigging, deformación, aprobación UGC y calidad visual pendientes.

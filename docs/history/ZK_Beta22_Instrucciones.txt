@@ -1,0 +1,13 @@
+ZK CLOTHES / STUDIO DUO — BETA 0.22 RECUPERACIÓN + GEOMETRY QA
+
+INSTALACIÓN: Blender 4.2+ > Edit > Preferences > Add-ons > Install from Disk.
+Instalar únicamente ZK_Fashion_Studio_Blender_Beta22.zip, no el ZIP Duo.
+Desactivar y retirar la versión previa primero. No se ha probado la instalación nativa en esta sesión.
+View3D > N > ZK Fashion. Biblioteca: 32 modelos GLB y 10 patrones. Se conservan los 29 GLB originales de 0.20 por SHA-256. Las tres faldas de 0.21 se recuperaron como GLB estáticos y se incorporaron con miniaturas. No se recuperó el generador paramétrico 0.21; no se incluye en esta reconstrucción. Roblox Studio conserva el plugin 0.2 sin cambios.
+
+NUEVO: Exportar > Cruces de geometría > Detectar cruces de geometría.
+Selecciona una sola malla en Object Mode. El análisis no modifica la malla; el resultado se muestra en el panel y como texto ZK_Contactos.json (Text Editor). El informe incluye conteo de contactos, pares de ejemplo e índices de caras. Malla base, sin modificadores ni animación. Hasta 30.000 triángulos y 100.000 pares candidatos; el informe señala si se alcanza el límite. El detector usa cajas envolventes y ejes de separación; excluye pares que comparten una posición cuantizada (costuras/adyacencias). Los contactos incluyen toques tangenciales, no todos son penetraciones; se deben inspeccionar. No detecta todos los defectos posibles ni sustituye validación Roblox.
+
+PRUEBAS: ZK_Pruebas_Beta22.json incluye los 32 informes de topología y contactos. 18 casos sintéticos a tres escalas; 3 entradas inválidas rechazadas y prueba de límite de cálculo. Todos los 32 GLB superaron la auditoría anterior (malla cerrada, UV no degeneradas, <= 4000 tris). 28 presentaron contactos a revisar y 4 no mostraron contactos en el alcance probado. No se ejecutó Blender ni Roblox Studio. No se repararon los contactos detectados.
+
+PRÓXIMO: reparación no destructiva, recuperación del generador plisado, ajuste a avatares, armature y pesos, jaulas oficiales y validación nativa. No declarar prendas listas para Marketplace. Referencias: https://create.roblox.com/docs/art/accessories/clothing-specifications y https://create.roblox.com/docs/art/accessories/validation-tool

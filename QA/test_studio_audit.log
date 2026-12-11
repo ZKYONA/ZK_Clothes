@@ -1,0 +1,39 @@
+PASS clean candidate not certified
+PASS missing handle
+PASS duplicate handle
+PASS wrong handle
+PASS missing mesh
+PASS attachment count
+PASS unknown type
+PASS script
+PASS extra part
+PASS double wrap
+PASS missing wrap
+PASS inner ID
+PASS outer ID
+PASS disabled
+PASS R6
+PASS rigid mismatch
+PASS anchored
+PASS collide
+PASS texture
+PASS body cage
+PASS rigid candidate
+PASS warning status
+PASS blocked overrides warning
+PASS unknown enabled
+PASS manifest remains unverified
+PASS manifest reject schema
+PASS manifest reject status
+PASS manifest reject file
+PASS manifest reject hash nonhex
+PASS manifest reject hash short
+PASS manifest reject bytes
+PASS manifest reject version
+PASS manifest reject cage names
+PASS manifest reject official flag
+PASS manifest reject roundtrip flag
+PASS manifest reject geometry
+PASS manifest reject missing weights
+PASS manifest reject topology hash
+TOTAL 38

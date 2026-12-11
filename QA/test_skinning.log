@@ -1,0 +1,27 @@
+test_bad_weights (__main__.Tests.test_bad_weights) ... ok
+test_degenerate (__main__.Tests.test_degenerate) ... ok
+test_edge (__main__.Tests.test_edge) ... ok
+test_far (__main__.Tests.test_far) ... ok
+test_limit (__main__.Tests.test_limit) ... ok
+test_loss (__main__.Tests.test_loss) ... ok
+test_loss_reject (__main__.Tests.test_loss_reject) ... ok
+test_missing (__main__.Tests.test_missing) ... ok
+test_mix (__main__.Tests.test_mix) ... ok
+test_nan (__main__.Tests.test_nan) ... ok
+test_no_allowed (__main__.Tests.test_no_allowed) ... ok
+test_no_inactive_vertex (__main__.Tests.test_no_inactive_vertex) ... ok
+test_no_weights (__main__.Tests.test_no_weights) ... ok
+test_normal (__main__.Tests.test_normal) ... ok
+test_outside (__main__.Tests.test_outside) ... ok
+test_report (__main__.Tests.test_report) ... ok
+test_root (__main__.Tests.test_root) ... ok
+test_root2 (__main__.Tests.test_root2) ... ok
+test_root_only (__main__.Tests.test_root_only) ... ok
+test_scale (__main__.Tests.test_scale) ... ok
+test_tie (__main__.Tests.test_tie) ... ok
+test_vertex (__main__.Tests.test_vertex) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.004s
+
+OK

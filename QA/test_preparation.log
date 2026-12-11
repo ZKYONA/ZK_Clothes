@@ -1,0 +1,26 @@
+test_audit_failed (__main__.TestPreparation.test_audit_failed) ... ok
+test_bad_sum (__main__.TestPreparation.test_bad_sum) ... ok
+test_between_cross (__main__.TestPreparation.test_between_cross) ... ok
+test_clean (__main__.TestPreparation.test_clean) ... ok
+test_degenerate (__main__.TestPreparation.test_degenerate) ... ok
+test_empty_vertex (__main__.TestPreparation.test_empty_vertex) ... ok
+test_five_bones (__main__.TestPreparation.test_five_bones) ... ok
+test_incomplete (__main__.TestPreparation.test_incomplete) ... ok
+test_inconsistent (__main__.TestPreparation.test_inconsistent) ... ok
+test_missing_audit (__main__.TestPreparation.test_missing_audit) ... ok
+test_missing_count (__main__.TestPreparation.test_missing_count) ... ok
+test_nan (__main__.TestPreparation.test_nan) ... ok
+test_negative (__main__.TestPreparation.test_negative) ... ok
+test_negative_count (__main__.TestPreparation.test_negative_count) ... ok
+test_other_warns (__main__.TestPreparation.test_other_warns) ... ok
+test_rollback (__main__.TestPreparation.test_rollback) ... ok
+test_rollback_failure (__main__.TestPreparation.test_rollback_failure) ... ok
+test_same_cross (__main__.TestPreparation.test_same_cross) ... ok
+test_success (__main__.TestPreparation.test_success) ... ok
+test_unknown_bone (__main__.TestPreparation.test_unknown_bone) ... ok
+test_valid_weights (__main__.TestPreparation.test_valid_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.002s
+
+OK

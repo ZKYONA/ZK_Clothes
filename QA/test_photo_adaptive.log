@@ -1,0 +1,25 @@
+test_bad_border (__main__.Tests.test_bad_border) ... ok
+test_bad_length (__main__.Tests.test_bad_length) ... ok
+test_bad_tolerance (__main__.Tests.test_bad_tolerance) ... ok
+test_deterministic (__main__.Tests.test_deterministic) ... ok
+test_empty (__main__.Tests.test_empty) ... ok
+test_flat (__main__.Tests.test_flat) ... ok
+test_gradient (__main__.Tests.test_gradient) ... ok
+test_horizontal (__main__.Tests.test_horizontal) ... ok
+test_internal_same_color (__main__.Tests.test_internal_same_color) ... ok
+test_landscape (__main__.Tests.test_landscape) ... ok
+test_nan (__main__.Tests.test_nan) ... ok
+test_noise (__main__.Tests.test_noise) ... ok
+test_old_rejects_gradient (__main__.Tests.test_old_rejects_gradient) ... ok
+test_pipeline (__main__.Tests.test_pipeline) ... ok
+test_portrait (__main__.Tests.test_portrait) ... ok
+test_rectangle (__main__.Tests.test_rectangle) ... ok
+test_reverse_gradient (__main__.Tests.test_reverse_gradient) ... ok
+test_skirt (__main__.Tests.test_skirt) ... ok
+test_transparent (__main__.Tests.test_transparent) ... ok
+test_vertical (__main__.Tests.test_vertical) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.345s
+
+OK

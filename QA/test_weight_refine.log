@@ -1,0 +1,25 @@
+test_all_locked (__main__.Tests.test_all_locked) ... ok
+test_bad_anchor (__main__.Tests.test_bad_anchor) ... ok
+test_bad_edge (__main__.Tests.test_bad_edge) ... ok
+test_bad_strength (__main__.Tests.test_bad_strength) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_empty_edges (__main__.Tests.test_empty_edges) ... ok
+test_energy (__main__.Tests.test_energy) ... ok
+test_history (__main__.Tests.test_history) ... ok
+test_invalid_influences (__main__.Tests.test_invalid_influences) ... ok
+test_invalid_weight (__main__.Tests.test_invalid_weight) ... ok
+test_island (__main__.Tests.test_island) ... ok
+test_limit (__main__.Tests.test_limit) ... ok
+test_local_bones (__main__.Tests.test_local_bones) ... ok
+test_locked (__main__.Tests.test_locked) ... ok
+test_nan (__main__.Tests.test_nan) ... ok
+test_normal (__main__.Tests.test_normal) ... ok
+test_original (__main__.Tests.test_original) ... ok
+test_root (__main__.Tests.test_root) ... ok
+test_top4 (__main__.Tests.test_top4) ... ok
+test_zero_change (__main__.Tests.test_zero_change) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.002s
+
+OK

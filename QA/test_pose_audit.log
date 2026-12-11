@@ -1,0 +1,25 @@
+test_area (__main__.Tests.test_area) ... ok
+test_area_compression (__main__.Tests.test_area_compression) ... ok
+test_collapse (__main__.Tests.test_collapse) ... ok
+test_compression (__main__.Tests.test_compression) ... ok
+test_config (__main__.Tests.test_config) ... ok
+test_degenerate_rest (__main__.Tests.test_degenerate_rest) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_empty_summary (__main__.Tests.test_empty_summary) ... ok
+test_float_index (__main__.Tests.test_float_index) ... ok
+test_index (__main__.Tests.test_index) ... ok
+test_invalid_config (__main__.Tests.test_invalid_config) ... ok
+test_length (__main__.Tests.test_length) ... ok
+test_nan (__main__.Tests.test_nan) ... ok
+test_partial (__main__.Tests.test_partial) ... ok
+test_rest (__main__.Tests.test_rest) ... ok
+test_rotation (__main__.Tests.test_rotation) ... ok
+test_rotation_3d (__main__.Tests.test_rotation_3d) ... ok
+test_stretch (__main__.Tests.test_stretch) ... ok
+test_summary (__main__.Tests.test_summary) ... ok
+test_translation (__main__.Tests.test_translation) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.005s
+
+OK
